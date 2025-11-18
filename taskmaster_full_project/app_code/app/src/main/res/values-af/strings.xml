@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskMaster</string>
+    <string name="login_title">Teken In</string>
+    <string name="biometrics_toggle">Aktiveer biometrie</string>
+    <string name="language_label">App-taal</string>
+    <string name="sync_success">Sinkronisering suksesvol</string>
+    <string name="security">Sekuriteit</string>
+    <string name="account">Rekening</string>
+    <string name="enable_notifications">Skakel kennisgewings aan</string>
+    <string name="logout">Teken uit</string>
+</resources>

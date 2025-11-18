@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">TaskMaster SA</string>
+    <string name="welcome">Welcome to TaskMaster SA</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="biometric_login">Use biometric</string>
+    <string name="dont_have_account">Don't have an account? Register</string>
+    <string name="hello_user">Hello,</string>
+    <string name="points_colon">Points:</string>
+    <string name="add_task">Add task</string>
+    <string name="settings">Settings</string>
+    <string name="today_tasks">Today's tasks</string>
+    <string name="complete">Complete</string>
+    <string name="view">View</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="priority">Priority</string>
+    <string name="due_date">Due date</string>
+    <string name="pick_date">Pick date</string>
+    <string name="save">Save</string>
+    <string name="account">Account</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="enable_biometric">Enable biometric login</string>
+    <string name="language">Language</string>
+    <string name="notifications">Notifications</string>
+    <string name="enable_notifications">Enable notifications</string>
+    <string name="logout">Log out</string>
+    <string name="view_task">View task</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save_success">Saved successfully</string>
+    <string name="network_error">Network error</string>
+</resources>
